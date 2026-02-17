@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Student Portal Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-header">
+            <div class="logo-section">
+                <strong style=" width:50; height: 40;"><img src="blogo1.jpeg" alt="logo"></strong>
+                <div style="color: #7e2e2e; font-size: 14px; font-weight: bold;"></div>
+                <!-- <div class="university-text">
+                     for Seconday Education
+                </div> -->
+            </div>
+        </div>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input 
+                    type="text" 
+                    id="username" 
+                    name="username" 
+                    placeholder="" 
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input 
+                    type="password" 
+                    id="password" 
+                    name="password" 
+                    placeholder="" 
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="session">Session</label>
+                <select id="session" name="session" required>
+                    <option value="">Select Session</option>
+                    <option value="jan-jun-2026">2024-2025</option>
+                    <option value="jul-dec-2025">2025-2026</option>
+                </select>
+            </div>
+
+            <div class="remember-section">
+                <input type="checkbox" id="remember" name="remember">
+                <label for="remember">Remember Password</label>
+            </div>
+
+            <button type="submit" class="sign-in-btn">Sign In</button>
+
+            <div class="forgot-password">
+                <a href="forget-pass.html">Forgot your password? Click here</a>
+            </div>
+
+            <div class="privacy-section">
+                <a href="#">Privacy Policy</a>
+            </div>
+
+            <div class="footer-section">
+    <img src="blogofinal.png" alt="Logo">
+    <div class="powered-text">
+        Powered by<br>
+        EDUVERSE
+    </div>
+</div>
+
+              
+                
+                
+            </div>
+        </form>
+    </div>
+
+    <script>
+        const loginForm = document.getElementById('loginForm');
+        
+        loginForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+            const session = document.getElementById('session').value;
+            const remember = document.getElementById('remember').checked;
+            
+            if (username && password && session) {
+                console.log('Login attempt:', { username, password, session, remember });
+                alert(`Login submitted!\nUsername: ${username}\nSession: ${session}`);
+            }
+        });
+    </script>
+</body>
+</html>

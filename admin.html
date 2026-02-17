@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard - EDUVERSE</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="admin-bar">
+    <div class="admin-left">
+        <div class="logo">EDUVERSE</div>
+        <div class="admin-details">
+            <span><strong>Role:</strong> Administrator</span>
+            <span><strong>ID:</strong> ADM001</span>
+        </div>
+    </div>
+
+    <div class="admin-center">
+        <h2>Admin Control Panel</h2>
+    </div>
+
+    <div class="admin-right">
+        <button onclick="logout()" class="logout-btn">Logout</button>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <ul>
+        <li onclick="setActive(this); loadDashboard()">Dashboard</li>
+        <li onclick="setActive(this); loadStudents()">Students</li>
+        <li onclick="setActive(this); loadTeachers()">Teachers</li>
+        <li onclick="setActive(this); loadClasses()">Classes</li>
+        <li onclick="setActive(this); loadReports()">Reports</li>
+    </ul>
+</nav>
+
+<!-- CONTENT -->
+<div class="content" id="mainContent"></div>
+
+<script src="admin.js"></script>
+</body>
+</html>

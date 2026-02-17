@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- TOP STUDENT INFO BAR -->
+    <div class="student-bar">
+        <div class="student-left">
+           <img src="bst1.jpeg" alt="Profile" onclick="loadProfile()" style="cursor:pointer;">
+            <div class="student-details">
+              <span><strong>ID: 7278</strong></span>
+              <span><strong>Standard:10th</strong> </span>
+              <span><strong>Section: A</strong></span>
+            </div>
+        </div>
+
+        <div class="student-center">
+            Simranjeet Singh
+        </div>
+
+        <div class="student-right">
+            <span class="emoji">🎓</span>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+<nav class="navbar">
+    <ul>
+        <li data-page="home" onclick="setActive(this); loadHome()">Home</li>
+        <li data-page="timetable" onclick="setActive(this); loadTimetable()">Timetable</li>
+        <li data-page="attendance" onclick="setActive(this); loadAttendance()">Attendance</li>
+        <li data-page="results" onclick="setActive(this); loadResults()">Results</li>
+        <li onclick="logout()">Logout</li>
+    </ul>
+</nav>
+
+
+    <!-- PAGE CONTENT -->
+   <div class="content" id="mainContent">
+        <h2>Scroll Down</h2>
+        <p>Notices </p>
+
+        <!-- dummy content -->
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

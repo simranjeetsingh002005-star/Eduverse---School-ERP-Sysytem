@@ -1,0 +1,263 @@
+
+/* GLOBAL CURSOR RESET */
+* {
+    caret-color: transparent;
+}
+html, body {
+    height: 100%;
+    overflow-x: hidden;   /* prevents horizontal shift */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+
+/* ===============================
+   TEACHER INFO BAR
+================================= */
+
+.teacher-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #e9f1ff;
+    padding: 10px 20px;
+    position: relative;
+}
+
+.teacher-bar img {
+    border-radius: 50%;
+    width: 100px;
+    height: 80px;
+}
+
+.teacher-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.teacher-details {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.3;
+}
+
+.teacher-center {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 24px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.teacher-right .emoji {
+    font-size: 30px;
+    animation: bounce 1.5s infinite;
+}
+
+
+/* EMOJI ANIMATION */
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+/* NAVBAR */
+.navbar {
+    position: sticky;
+    top: 0;
+    background: #003366;
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar li {
+    color: white;
+    padding: 15px 25px;
+    cursor: pointer;
+}
+
+.navbar li:hover {
+    background: #0055aa;
+}
+
+.navbar li.active {
+    background: #0055aa;
+    font-weight: bold;
+    border-bottom: 3px solid #ffcc00;
+}
+
+
+/* CONTENT */
+.content {
+    padding: 20px;
+}
+
+.box {
+    height: 300px;
+    background: #f2f2f2;
+    margin: 20px 0;
+}
+
+.sub-text {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* QUICK ACTION CARDS */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* SECTIONS */
+.section {
+    margin-bottom: 30px;
+}
+
+.section h3 {
+    margin-bottom: 10px;
+    color: #003366;
+}
+
+.list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.list li {
+    background: #f2f6ff;
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-left: 4px solid #003366;
+}
+/* ===============================
+   PROFESSIONAL ATTENDANCE MODULE
+================================= */
+
+.attendance-container {
+    margin-top: 20px;
+}
+
+.attendance-header {
+    margin-bottom: 20px;
+}
+
+.attendance-date {
+    margin-bottom: 15px;
+}
+
+.summary-boxes {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.summary-card {
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    min-width: 120px;
+}
+
+.present-box { background: #e6ffe6; }
+.absent-box { background: #ffe6e6; }
+.leave-box { background: #fff5cc; }
+.total-box { background: #e6f0ff; }
+
+.attendance-actions {
+    margin-bottom: 15px;
+}
+
+.attendance-actions button {
+    padding: 7px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: 500;
+    margin-right: 10px;
+}
+
+.btn-present { background: #28a745; color: white; }
+.btn-absent { background: #dc3545; color: white; }
+.btn-submit { background: #003366; color: white; padding: 10px 25px; }
+
+.attendance-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.attendance-table thead {
+    background: #003366;
+    color: #ffffff;
+}
+
+.attendance-table th,
+.attendance-table td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+.attendance-table tbody tr {
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.attendance-table tbody tr:hover {
+    background-color: #f5f9ff;
+}
+
+.col-sno { width: 8%; text-align:center; }
+.col-roll { width: 15%; }
+.col-name { width: 45%; }
+.col-status { width: 20%; }
+
+.attendanceSelect {
+    padding: 5px 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+/* Date Validation Error */
+.date-error {
+    color: #dc3545;
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+.input-error {
+    border: 2px solid #dc3545 !important;
+}
+

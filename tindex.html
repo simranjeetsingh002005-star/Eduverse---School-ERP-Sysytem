@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Teacher Dashboard</title>
+    <link rel="stylesheet" href="tindex.css">
+</head>
+<body>
+
+    <!-- ===============================
+         TEACHER INFO BAR
+    ================================== -->
+    <div class="teacher-bar">
+        <div class="teacher-left">
+            <img src="bst1.jpg" alt="Profile" onclick="loadProfile()" style="cursor:pointer;">
+            <div class="teacher-details">
+                <span><strong>E-ID: 7278</strong></span>
+                <span><strong>Department: Computer Applications</strong></span>
+                <span><strong>Designation: Class Mentor</strong></span>
+            </div>
+        </div>
+
+        <div class="teacher-center">
+            <h2>Simranjeet Singh</h2>
+        </div>
+
+        <div class="teacher-right">
+            <span class="emoji">🎓</span>
+        </div>
+    </div>
+
+    <!-- ===============================
+         NAVBAR
+    ================================== -->
+    <nav class="navbar">
+        <ul>
+            <li onclick="setActive(this); loadHome()">Home</li>
+            <li onclick="setActive(this); loadTimetable()">Timetable</li>
+            <li onclick="setActive(this); loadClasses()">Classes</li>
+            <li onclick="logout()">Logout</li>
+        </ul>
+    </nav>
+
+    <!-- ===============================
+         MAIN CONTENT
+    ================================== -->
+    <div class="content" id="mainContent"></div>
+
+    <script src="tindex.js"></script>
+
+</body>
+</html>
